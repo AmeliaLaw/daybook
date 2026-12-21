@@ -1,6 +1,5 @@
-// Daybook settings. Keep this file next to the HTML page and don't replace it
-// when you upload a new version of the page.
+// this is where we keep the database address so that we can just replace the website code without worrying about it
 window.DAYBOOK_CONFIG = {
-  url: "https://YOUR-PROJECT.supabase.co",   // Supabase: Project Settings > API > Project URL
-  key: "YOUR-ANON-KEY"                        // Supabase: Project Settings > API > anon public key
+  url: "https://rxvqfakjundmkzwxruth.supabase.co",           // supabase project db url
+  key: "sb_publishable_MguHxMfJaAEBcDJ74vB34w_wB6kyesr"      // supabase publishable_key
 };
